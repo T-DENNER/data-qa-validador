@@ -1,5 +1,4 @@
-#
-Data QA Validador
+# Data QA Validador
 
 Validador automatizado de qualidade de dados em Python (Pandas) que detecta valores nulos, registros duplicados, campos obrigatórios vazios e divergências em ROI, gerando um relatório de erros em Excel.
 
